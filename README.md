@@ -1,143 +1,146 @@
-dhruv613/Zyro-Chat-# Zyro - PDF Chat Application
+<div align="center">
 
-## Overview
-Zyro is a powerful PDF chat application built with Streamlit and LlamaIndex, powered by Google's Gemini AI. Users can upload PDF documents and ask questions about them using natural language.
+# ⚡ ZYRO AI
 
-**Current State**: Fully functional and deployed on Replit
-**Last Updated**: October 20, 2025
+### *Chat Beyond PDFs*
 
-## Key Features
-- PDF upload and processing with drag-and-drop interface
-- AI-powered chat using Google Gemini 2.0 Flash model
-- Automatic document indexing with persistent storage
-- Streaming responses for real-time interaction
-- File validation (PDF only, 50MB limit)
-- Comprehensive error handling and logging
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=AI+Powered+PDF+Chat;Gemini+2.0+%2B+LlamaIndex;Semantic+Search+Engine;Fast+%2B+Minimal+%2B+Smart" />
 
-## Project Architecture
+<br>
 
-### Technology Stack
-- **Frontend**: Streamlit (web UI framework)
-- **AI/ML**: 
-  - LlamaIndex Core (document indexing and retrieval)
-  - Google Gemini 2.0 Flash (language model)
-  - Google Text Embedding 004 (embeddings)
-- **Language**: Python 3.11
+<img src="https://img.shields.io/badge/Gemini-2.0_Flash-00F7FF?style=flat-square&logo=google" />
+<img src="https://img.shields.io/badge/RAG-LlamaIndex-ff006e?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3.11-FFD43B?style=flat-square&logo=python" />
+<img src="https://img.shields.io/badge/UI-Streamlit-ff4b4b?style=flat-square&logo=streamlit" />
 
-### Project Structure
-```
-/
-├── app.py                    # Main Streamlit application
-├── config.py                 # Configuration settings (fallback for API key)
-├── requirements.txt          # Python dependencies
-├── .streamlit/
-│   └── config.toml          # Streamlit server configuration (port 5000)
-├── data/                    # Uploaded PDF storage
-├── storage/                 # Vector index storage (persisted)
-└── replit.md               # This file
-```
+</div>
 
-### Key Configuration
-- **Port**: 5000 (configured in .streamlit/config.toml)
-- **Host**: 0.0.0.0 (allows Replit proxy access)
-- **Model**: gemini-2.0-flash (Google Gemini)
-- **Embeddings**: text-embedding-004 (Google)
-- **File Size Limit**: 50MB per PDF
-- **CORS**: Disabled for Replit iframe compatibility
+---
 
-## Environment Variables
-- `GOOGLE_API_KEY`: Required - Google Gemini API key for AI functionality
+## 🧠 Overview
 
-## Deployment
-- **Type**: Autoscale deployment
-- **Command**: `streamlit run app.py --server.port=5000 --server.address=0.0.0.0`
-- **Suitable for**: Stateless web application (uses file-based persistent storage)
+Zyro AI is an intelligent PDF chat application that allows users to upload documents and interact with them using natural language.
 
-## Recent Changes (October 20, 2025)
-1. Fixed deprecated model name from `gemini-1.5-flash` to `gemini-2.0-flash`
-2. Cleaned up requirements.txt to remove conflicting packages (gpt-index, old llama-index)
-3. Configured Streamlit for Replit environment:
-   - Port 5000 binding
-   - 0.0.0.0 host address
-   - CORS and XSRF protection disabled for iframe compatibility
-4. Updated .gitignore to exclude Replit-specific directories and generated files
-5. Set up deployment configuration for autoscale
+Built using:
+- Gemini 2.0 Flash
+- LlamaIndex
+- Vector embeddings
+- Streamlit
 
-## Development Notes
-- The application uses persistent storage for vector indices (storage/ directory)
-- PDFs are stored in the data/ directory
-- Existing PDFs in data/ are automatically indexed on startup
-- The app uses absolute paths to avoid working directory issues
-- Logging is configured at INFO level for debugging
+The system uses Retrieval-Augmented Generation (RAG) for context-aware responses.
 
+---
 
-## Overview
-Zyro is a powerful PDF chat application built with Streamlit and LlamaIndex, powered by Google's Gemini AI. Users can upload PDF documents and ask questions about them using natural language.
+## ✨ Features
 
-**Current State**: Fully functional and deployed on Replit
-**Last Updated**: October 20, 2025
+- 📄 PDF Upload & Processing
+- 🤖 AI Chat with Documents
+- ⚡ Streaming Responses
+- 🧠 Semantic Search
+- 💾 Persistent Vector Storage
+- 🔍 Context-Aware Retrieval
+- 🚀 Fast & Lightweight
 
-## Key Features
-- PDF upload and processing with drag-and-drop interface
-- AI-powered chat using Google Gemini 2.0 Flash model
-- Automatic document indexing with persistent storage
-- Streaming responses for real-time interaction
-- File validation (PDF only, 50MB limit)
-- Comprehensive error handling and logging
+---
 
-## Project Architecture
+## 🛠️ Tech Stack
 
-### Technology Stack
-- **Frontend**: Streamlit (web UI framework)
-- **AI/ML**: 
-  - LlamaIndex Core (document indexing and retrieval)
-  - Google Gemini 2.0 Flash (language model)
-  - Google Text Embedding 004 (embeddings)
-- **Language**: Python 3.11
+<div align="center">
 
-### Project Structure
-```
-/
-├── app.py                    # Main Streamlit application
-├── config.py                 # Configuration settings (fallback for API key)
-├── requirements.txt          # Python dependencies
-├── .streamlit/
-│   └── config.toml          # Streamlit server configuration (port 5000)
-├── data/                    # Uploaded PDF storage
-├── storage/                 # Vector index storage (persisted)
-└── replit.md               # This file
+<img src="https://skillicons.dev/icons?i=python,github,vscode" />
+
+</div>
+
+| Layer | Technology |
+|---|---|
+| Frontend | Streamlit |
+| AI Model | Gemini 2.0 Flash |
+| RAG Engine | LlamaIndex |
+| Embeddings | text-embedding-004 |
+| Backend | Python 3.11 |
+
+---
+
+## ⚙️ Architecture
+
+```txt
+PDF → Embeddings → Vector Storage → Gemini AI → Response
 ```
 
-### Key Configuration
-- **Port**: 5000 (configured in .streamlit/config.toml)
-- **Host**: 0.0.0.0 (allows Replit proxy access)
-- **Model**: gemini-2.0-flash (Google Gemini)
-- **Embeddings**: text-embedding-004 (Google)
-- **File Size Limit**: 50MB per PDF
-- **CORS**: Disabled for Replit iframe compatibility
+---
 
-## Environment Variables
-- `GOOGLE_API_KEY`: Required - Google Gemini API key for AI functionality
+## 📂 Project Structure
 
-## Deployment
-- **Type**: Autoscale deployment
-- **Command**: `streamlit run app.py --server.port=5000 --server.address=0.0.0.0`
-- **Suitable for**: Stateless web application (uses file-based persistent storage)
+```bash
+Zyro/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+│
+├── data/
+├── storage/
+│
+└── README.md
+```
 
-## Recent Changes (October 20, 2025)
-1. Fixed deprecated model name from `gemini-1.5-flash` to `gemini-2.0-flash`
-2. Cleaned up requirements.txt to remove conflicting packages (gpt-index, old llama-index)
-3. Configured Streamlit for Replit environment:
-   - Port 5000 binding
-   - 0.0.0.0 host address
-   - CORS and XSRF protection disabled for iframe compatibility
-4. Updated .gitignore to exclude Replit-specific directories and generated files
-5. Set up deployment configuration for autoscale
+---
 
-## Development Notes
-- The application uses persistent storage for vector indices (storage/ directory)
-- PDFs are stored in the data/ directory
-- Existing PDFs in data/ are automatically indexed on startup
-- The app uses absolute paths to avoid working directory issues
-- Logging is configured at INFO level for debugging
+## 🚀 Installation
 
+### Clone Repository
+
+```bash
+git clone https://github.com/dhruv613/Zyro-Chat-.git
+cd Zyro-Chat-
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 🔑 Environment Variables
+
+```env
+GOOGLE_API_KEY=your_api_key_here
+```
+
+---
+
+## 🌌 Future Goals
+
+- Multi-PDF Chat
+- OCR Support
+- Voice Interaction
+- Cloud Deployment
+- Better UI/UX
+- Authentication System
+- Desktop & Mobile Support
+
+---
+
+## ⭐ Support
+
+If you like the project:
+
+- ⭐ Star the repository
+- 🍴 Fork the project
+- 🚀 Contribute improvements
+
+---
+
+<div align="center">
+
+### ❤️ Built with AI & Python
+
+</div>
